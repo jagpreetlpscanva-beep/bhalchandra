@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #c8902c;
+  --gold-light: #e0b45c;
+  --cream: #faf4e8;
+  --ink: #3d2817;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-cream text-ink font-sans;
+    overflow-x: hidden;
+  }
+
+  /* Respect users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  ::selection {
+    background: rgba(200, 144, 44, 0.3);
+    color: #2a1b0e;
+  }
+}
+
+@layer components {
+  .container-px {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  /* wider container for the stretched, premium hero */
+  .container-wide {
+    @apply mx-auto w-full max-w-[1600px] px-5 sm:px-8 lg:px-14 xl:px-20;
+  }
+
+  /* fine luxury grain — sits over the gradient at very low opacity */
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 160px 160px;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.28em];
+  }
+
+  /* Subtle textured paper background for light sections */
+  .paper-bg {
+    background-color: #faf4e8;
+    background-image: radial-gradient(
+        circle at 1px 1px,
+        rgba(200, 144, 44, 0.06) 1px,
+        transparent 0
+      );
+    background-size: 28px 28px;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #e0b45c 0%, #c8902c 60%, #a67320 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-shadow-gold {
+    text-shadow: 0 0 30px rgba(224, 180, 92, 0.45);
+  }
+}
+
+/* Custom scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 11px;
+}
+::-webkit-scrollbar-track {
+  background: #f3e9d5;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d4a03c, #a67320);
+  border-radius: 99px;
+  border: 2px solid #f3e9d5;
+}
+
+/* ---- Google Website Translate: hide its banner/gadget chrome ---- */
+.goog-te-banner-frame,
+.goog-te-gadget-icon,
+#goog-gt-tt,
+.goog-te-balloon-frame {
+  display: none !important;
+}
+.goog-te-gadget {
+  height: 0;
+  overflow: hidden;
+  font-size: 0 !important;
+}
+body {
+  top: 0 !important;
+}
+.skiptranslate iframe {
+  display: none !important;
+}
+
+/* ---- Hide the brief English flash until Google Translate applies ---- */
+html.gt-translating body {
+  visibility: hidden !important;
+}
+html.gt-translating::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: #FCF8F2 url("/brand/logo.png") center center / 96px 96px no-repeat;
+  animation: gt-splash-pulse 1.1s ease-in-out infinite;
+}
+@keyframes gt-splash-pulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+/* ============================================================
+   Premium button interactions (no theme/colour changes)
+   ============================================================ */
+button, a { -webkit-tap-highlight-color: transparent; }
+
+/* Primary gold CTA buttons: shine sweep + lift + glow + press */
+.shadow-gold-btn {
+  position: relative;
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.shadow-gold-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.45) 50%, transparent 70%);
+  background-size: 250% 100%;
+  background-position: 160% 0;
+  transition: background-position .7s ease;
+  pointer-events: none;
+}
+.shadow-gold-btn:hover::after { background-position: -160% 0; }
+.shadow-gold-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -8px rgba(192, 138, 46, 0.65);
+}
+.shadow-gold-btn:active { transform: translateY(0) scale(0.97); }
+.shadow-gold-btn:disabled { transform: none; box-shadow: none; }
+.shadow-gold-btn:disabled::after { display: none; }
+
+/* Outline / secondary buttons (anchors & buttons with a gold border): gentle lift */
+a[class*="border-gold-500"], button[class*="border-gold-500"] {
+  transition: transform .25s ease, background-color .25s ease, color .25s ease, box-shadow .25s ease;
+}
+a[class*="border-gold-500"]:hover, button[class*="border-gold-500"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -12px rgba(192, 138, 46, 0.5);
+}
+a[class*="border-gold-500"]:active, button[class*="border-gold-500"]:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Reduced-motion users: disable the movement */
+@media (prefers-reduced-motion: reduce) {
+  .shadow-gold-btn, .shadow-gold-btn::after,
+  a[class*="border-gold-500"], button[class*="border-gold-500"] {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* ============================================================
+   Scroll reveal + ambient motion (theme unchanged)
+   ============================================================ */
+@keyframes rr-shimmer { to { background-position: 220% center; } }
+@keyframes rr-pulse { 0%, 100% { opacity: .5; transform: scale(1); } 50% { opacity: .95; transform: scale(1.07); } }
+
+/* JS adds .reveal (so nothing hides if JS is off), then .reveal-in when in view */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+  will-change: opacity, transform;
+}
+.reveal.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* shimmering gold text (opt-in via class) */
+.shimmer-text {
+  background: linear-gradient(90deg, #a9781f, #e6b450, #f7e3ac, #e6b450, #a9781f);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rr-shimmer 4.5s linear infinite;
+}
+.pulse-glow { animation: rr-pulse 3.2s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .shimmer-text, .pulse-glow { animation: none; }
+}
+
+/* ---- Print: only the #print-portal document (clean, single-page PDF) ----
+   Everything else on the page is a sibling of #print-portal at the body level,
+   so hiding "body > * except #print-portal" removes ALL of their layout height
+   too (not just their visibility) — that's what keeps this to exactly 1 page. */
+@media print {
+  @page { size: A4; margin: 0; }
+  html, body {
+    height: auto !important;
+    background: #fff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body > *:not(#print-portal) { display: none !important; }
+  #print-portal {
+    display: block !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+  #print-portal * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+}
