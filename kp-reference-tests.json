@@ -1,0 +1,1975 @@
+{
+ "note": "Reference values from Swiss Ephemeris (Moshier mode), KP ayanamsa, Placidus, Mean Rahu. Use as test vectors with tolerance 0.02 degrees; sub-lord comparisons are only meaningful when the longitude is not within 0.005 degrees of a boundary.",
+ "charts": [
+  {
+   "name": "Delhi 1990-08-14 06:42",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2448117.55,
+   "lat": 28.6139,
+   "lon": 77.209,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.6332,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 127.82391,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 2,
+     "lon": 153.9344,
+     "sign_lord": "Mercury",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 3,
+     "lon": 183.80456,
+     "sign_lord": "Venus",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 4,
+     "lon": 215.98051,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 5,
+     "lon": 248.17843,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 6,
+     "lon": 278.96429,
+     "sign_lord": "Saturn",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 7,
+     "lon": 307.82391,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 8,
+     "lon": 333.9344,
+     "sign_lord": "Jupiter",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 9,
+     "lon": 3.80456,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 10,
+     "lon": 35.98051,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 11,
+     "lon": 68.17843,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 12,
+     "lon": 98.96429,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    }
+   ],
+   "sripati_cusps": [
+    112.51668,
+    142.51668,
+    171.90221,
+    201.28774,
+    231.28774,
+    261.90221,
+    292.51668,
+    322.51668,
+    351.90221,
+    21.28774,
+    51.28774,
+    81.90221
+   ],
+   "ascendant": 127.82391,
+   "mc": 35.98051,
+   "planets": {
+    "Sun": {
+     "lon": 117.37911,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    "Moon": {
+     "lon": 32.51596,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    "Mars": {
+     "lon": 26.91282,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    "Mercury": {
+     "lon": 144.60654,
+     "retro": false,
+     "sign_lord": "Sun",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Jupiter": {
+     "lon": 95.4545,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Venus": {
+     "lon": 96.52546,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Saturn": {
+     "lon": 266.31089,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Rahu(mean)": {
+     "lon": 282.91176,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Ketu": {
+     "lon": 102.91176,
+     "retro": true,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    }
+   }
+  },
+  {
+   "name": "Lucknow 1985-03-02 18:15",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2446127.03125,
+   "lat": 26.8467,
+   "lon": 80.9462,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.54958,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 140.79449,
+     "sign_lord": "Sun",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    {
+     "house": 2,
+     "lon": 168.26777,
+     "sign_lord": "Mercury",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    {
+     "house": 3,
+     "lon": 198.65069,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 4,
+     "lon": 230.26739,
+     "sign_lord": "Mars",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    {
+     "house": 5,
+     "lon": 261.65097,
+     "sign_lord": "Jupiter",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    {
+     "house": 6,
+     "lon": 292.05781,
+     "sign_lord": "Saturn",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    {
+     "house": 7,
+     "lon": 320.79449,
+     "sign_lord": "Saturn",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 8,
+     "lon": 348.26777,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    {
+     "house": 9,
+     "lon": 18.65069,
+     "sign_lord": "Mars",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    {
+     "house": 10,
+     "lon": 50.26739,
+     "sign_lord": "Venus",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    {
+     "house": 11,
+     "lon": 81.65097,
+     "sign_lord": "Mercury",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 12,
+     "lon": 112.05781,
+     "sign_lord": "Moon",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    }
+   ],
+   "sripati_cusps": [
+    125.70664,
+    155.70664,
+    185.53094,
+    215.35524,
+    245.35524,
+    275.53094,
+    305.70664,
+    335.70664,
+    5.53094,
+    35.35524,
+    65.35524,
+    95.53094
+   ],
+   "ascendant": 140.79449,
+   "mc": 50.26739,
+   "planets": {
+    "Sun": {
+     "lon": 318.33931,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Moon": {
+     "lon": 78.01411,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Mars": {
+     "lon": 357.17315,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    "Mercury": {
+     "lon": 328.15167,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Jupiter": {
+     "lon": 281.73382,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Venus": {
+     "lon": 356.38374,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    "Saturn": {
+     "lon": 214.55515,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Rahu(mean)": {
+     "lon": 28.39338,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    "Ketu": {
+     "lon": 208.39338,
+     "retro": true,
+     "sign_lord": "Venus",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    }
+   }
+  },
+  {
+   "name": "Mumbai 2000-01-01 00:05",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2451544.274306,
+   "lat": 19.076,
+   "lon": 72.8777,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.75634,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 157.54168,
+     "sign_lord": "Mercury",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 2,
+     "lon": 186.98937,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 3,
+     "lon": 217.29088,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 4,
+     "lon": 247.5002,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 5,
+     "lon": 277.75998,
+     "sign_lord": "Saturn",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 6,
+     "lon": 308.13461,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 7,
+     "lon": 337.54168,
+     "sign_lord": "Jupiter",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 8,
+     "lon": 6.98937,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 9,
+     "lon": 37.29088,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 10,
+     "lon": 67.5002,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 11,
+     "lon": 97.75998,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 12,
+     "lon": 128.13461,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    }
+   ],
+   "sripati_cusps": [
+    142.53477,
+    172.53477,
+    202.52094,
+    232.50711,
+    262.50711,
+    292.52094,
+    322.53477,
+    352.53477,
+    22.52094,
+    52.50711,
+    82.50711,
+    112.52094
+   ],
+   "ascendant": 157.54168,
+   "mc": 67.5002,
+   "planets": {
+    "Sun": {
+     "lon": 255.87281,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Moon": {
+     "lon": 190.80074,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Mars": {
+     "lon": 303.64408,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    "Mercury": {
+     "lon": 247.00495,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Jupiter": {
+     "lon": 1.468,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Venus": {
+     "lon": 216.93236,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Saturn": {
+     "lon": 16.65425,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Rahu(mean)": {
+     "lon": 101.32273,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Ketu": {
+     "lon": 281.32273,
+     "retro": true,
+     "sign_lord": "Saturn",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    }
+   }
+  },
+  {
+   "name": "Varanasi 1975-11-23 23:50",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2442740.263889,
+   "lat": 25.3176,
+   "lon": 82.9739,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.427,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 129.67161,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 2,
+     "lon": 156.6428,
+     "sign_lord": "Mercury",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 3,
+     "lon": 186.8946,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 4,
+     "lon": 218.73224,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 5,
+     "lon": 250.25159,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 6,
+     "lon": 280.65538,
+     "sign_lord": "Saturn",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    {
+     "house": 7,
+     "lon": 309.67161,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 8,
+     "lon": 336.6428,
+     "sign_lord": "Jupiter",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 9,
+     "lon": 6.8946,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 10,
+     "lon": 38.73224,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 11,
+     "lon": 70.25159,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 12,
+     "lon": 100.65538,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    }
+   ],
+   "sripati_cusps": [
+    114.51505,
+    144.51505,
+    174.20192,
+    203.8888,
+    233.8888,
+    264.20192,
+    294.51505,
+    324.51505,
+    354.20192,
+    23.8888,
+    53.8888,
+    84.20192
+   ],
+   "ascendant": 129.67161,
+   "mc": 38.73224,
+   "planets": {
+    "Sun": {
+     "lon": 217.40753,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Moon": {
+     "lon": 95.1839,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Mars": {
+     "lon": 67.09193,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Mercury": {
+     "lon": 214.50082,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Jupiter": {
+     "lon": 351.80654,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    "Venus": {
+     "lon": 171.65378,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Saturn": {
+     "lon": 99.47431,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Rahu(mean)": {
+     "lon": 207.86506,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Ketu": {
+     "lon": 27.86506,
+     "retro": true,
+     "sign_lord": "Mars",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    }
+   }
+  },
+  {
+   "name": "Jaipur 1995-06-30 12:00",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2449898.770833,
+   "lat": 26.9124,
+   "lon": 75.7873,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.70002,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 157.32642,
+     "sign_lord": "Mercury",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 2,
+     "lon": 185.64821,
+     "sign_lord": "Venus",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 3,
+     "lon": 216.07079,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 4,
+     "lon": 247.3542,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 5,
+     "lon": 278.65681,
+     "sign_lord": "Saturn",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 6,
+     "lon": 309.0854,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 7,
+     "lon": 337.32642,
+     "sign_lord": "Jupiter",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 8,
+     "lon": 5.64821,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 9,
+     "lon": 36.07079,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 10,
+     "lon": 67.3542,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 11,
+     "lon": 98.65681,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 12,
+     "lon": 129.0854,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    }
+   ],
+   "sripati_cusps": [
+    142.33105,
+    172.33105,
+    202.34031,
+    232.34957,
+    262.34957,
+    292.34031,
+    322.33105,
+    352.33105,
+    22.34031,
+    52.34957,
+    82.34957,
+    112.34031
+   ],
+   "ascendant": 157.32642,
+   "mc": 67.3542,
+   "planets": {
+    "Sun": {
+     "lon": 74.3271,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Moon": {
+     "lon": 99.06689,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Mars": {
+     "lon": 144.26508,
+     "retro": false,
+     "sign_lord": "Sun",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Mercury": {
+     "lon": 52.53265,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Jupiter": {
+     "lon": 223.47607,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Venus": {
+     "lon": 60.18126,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    "Saturn": {
+     "lon": 331.02136,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Rahu(mean)": {
+     "lon": 188.52128,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Ketu": {
+     "lon": 8.52128,
+     "retro": true,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    }
+   }
+  },
+  {
+   "name": "Chennai 1982-09-09 04:30",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2445221.458333,
+   "lat": 13.0827,
+   "lon": 80.2707,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.51373,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 120.32974,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 2,
+     "lon": 149.28553,
+     "sign_lord": "Sun",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 3,
+     "lon": 180.48398,
+     "sign_lord": "Venus",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 4,
+     "lon": 211.7741,
+     "sign_lord": "Mars",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 5,
+     "lon": 241.77289,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 6,
+     "lon": 270.96972,
+     "sign_lord": "Saturn",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 7,
+     "lon": 300.32974,
+     "sign_lord": "Saturn",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 8,
+     "lon": 329.28553,
+     "sign_lord": "Saturn",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 9,
+     "lon": 0.48398,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 10,
+     "lon": 31.7741,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 11,
+     "lon": 61.77289,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 12,
+     "lon": 90.96972,
+     "sign_lord": "Moon",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    }
+   ],
+   "sripati_cusps": [
+    105.57047,
+    135.57047,
+    166.05192,
+    196.53337,
+    226.53337,
+    256.05192,
+    285.57047,
+    315.57047,
+    346.05192,
+    16.53337,
+    46.53337,
+    76.05192
+   ],
+   "ascendant": 120.32974,
+   "mc": 31.7741,
+   "planets": {
+    "Sun": {
+     "lon": 142.43577,
+     "retro": false,
+     "sign_lord": "Sun",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Moon": {
+     "lon": 29.59227,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    "Mars": {
+     "lon": 209.03279,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Mercury": {
+     "lon": 169.18022,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Jupiter": {
+     "lon": 193.94444,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Venus": {
+     "lon": 127.79262,
+     "retro": false,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Saturn": {
+     "lon": 176.98869,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    "Rahu(mean)": {
+     "lon": 76.38153,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Ketu": {
+     "lon": 256.38153,
+     "retro": true,
+     "sign_lord": "Jupiter",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    }
+   }
+  },
+  {
+   "name": "Kolkata 2010-12-25 15:20",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2455555.909722,
+   "lat": 22.5726,
+   "lon": 88.3639,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.9185,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 47.03746,
+     "sign_lord": "Venus",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    {
+     "house": 2,
+     "lon": 72.09288,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 3,
+     "lon": 96.46788,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 4,
+     "lon": 123.55879,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 5,
+     "lon": 155.70067,
+     "sign_lord": "Mercury",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 6,
+     "lon": 191.86238,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 7,
+     "lon": 227.03746,
+     "sign_lord": "Mars",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    {
+     "house": 8,
+     "lon": 252.09288,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 9,
+     "lon": 276.46788,
+     "sign_lord": "Saturn",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 10,
+     "lon": 303.55879,
+     "sign_lord": "Saturn",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 11,
+     "lon": 335.70067,
+     "sign_lord": "Jupiter",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 12,
+     "lon": 11.86238,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    }
+   ],
+   "sripati_cusps": [
+    29.79101,
+    59.79101,
+    85.29812,
+    110.80523,
+    140.80523,
+    175.29812,
+    209.79101,
+    239.79101,
+    265.29812,
+    290.80523,
+    320.80523,
+    355.29812
+   ],
+   "ascendant": 47.03746,
+   "mc": 303.55879,
+   "planets": {
+    "Sun": {
+     "lon": 249.56873,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Moon": {
+     "lon": 122.85766,
+     "retro": false,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Mars": {
+     "lon": 259.36857,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Mercury": {
+     "lon": 237.73448,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    "Jupiter": {
+     "lon": 331.80619,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Venus": {
+     "lon": 203.52563,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Saturn": {
+     "lon": 172.41466,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Rahu(mean)": {
+     "lon": 248.73812,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Ketu": {
+     "lon": 68.73812,
+     "retro": true,
+     "sign_lord": "Mercury",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    }
+   }
+  },
+  {
+   "name": "Hyderabad 1968-05-17 09:10",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2439993.652778,
+   "lat": 17.385,
+   "lon": 78.4867,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.31694,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 81.32433,
+     "sign_lord": "Mercury",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 2,
+     "lon": 106.47651,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 3,
+     "lon": 134.30576,
+     "sign_lord": "Sun",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    {
+     "house": 4,
+     "lon": 165.81697,
+     "sign_lord": "Mercury",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    {
+     "house": 5,
+     "lon": 199.19241,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 6,
+     "lon": 231.36341,
+     "sign_lord": "Mars",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    {
+     "house": 7,
+     "lon": 261.32433,
+     "sign_lord": "Jupiter",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    {
+     "house": 8,
+     "lon": 286.47651,
+     "sign_lord": "Saturn",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    {
+     "house": 9,
+     "lon": 314.30576,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    {
+     "house": 10,
+     "lon": 345.81697,
+     "sign_lord": "Jupiter",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    {
+     "house": 11,
+     "lon": 19.19241,
+     "sign_lord": "Mars",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    {
+     "house": 12,
+     "lon": 51.36341,
+     "sign_lord": "Venus",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    }
+   ],
+   "sripati_cusps": [
+    65.40643,
+    95.40643,
+    123.57065,
+    151.73486,
+    181.73486,
+    213.57065,
+    245.40643,
+    275.40643,
+    303.57065,
+    331.73486,
+    1.73486,
+    33.57065
+   ],
+   "ascendant": 81.32433,
+   "mc": 345.81697,
+   "planets": {
+    "Sun": {
+     "lon": 32.97628,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    "Moon": {
+     "lon": 276.86036,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    "Mars": {
+     "lon": 42.68072,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Mercury": {
+     "lon": 53.95278,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    "Jupiter": {
+     "lon": 123.46569,
+     "retro": false,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Venus": {
+     "lon": 23.71682,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Saturn": {
+     "lon": 357.12413,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    "Rahu(mean)": {
+     "lon": 353.41359,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    "Ketu": {
+     "lon": 173.41359,
+     "retro": true,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    }
+   }
+  },
+  {
+   "name": "Ahmedabad 2005-02-28 21:45",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2453430.177083,
+   "lat": 23.0225,
+   "lon": 72.5714,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.83053,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 178.97733,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 2,
+     "lon": 208.11561,
+     "sign_lord": "Venus",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 3,
+     "lon": 238.27108,
+     "sign_lord": "Mars",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    {
+     "house": 4,
+     "lon": 269.23761,
+     "sign_lord": "Jupiter",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 5,
+     "lon": 300.70098,
+     "sign_lord": "Saturn",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 6,
+     "lon": 331.22039,
+     "sign_lord": "Jupiter",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 7,
+     "lon": 358.97733,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    {
+     "house": 8,
+     "lon": 28.11561,
+     "sign_lord": "Mars",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 9,
+     "lon": 58.27108,
+     "sign_lord": "Venus",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 10,
+     "lon": 89.23761,
+     "sign_lord": "Mercury",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 11,
+     "lon": 120.70098,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 12,
+     "lon": 151.22039,
+     "sign_lord": "Mercury",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    }
+   ],
+   "sripati_cusps": [
+    164.02071,
+    194.02071,
+    224.10747,
+    254.19423,
+    284.19423,
+    314.10747,
+    344.02071,
+    14.02071,
+    44.10747,
+    74.19423,
+    104.19423,
+    134.10747
+   ],
+   "ascendant": 178.97733,
+   "mc": 89.23761,
+   "planets": {
+    "Sun": {
+     "lon": 316.34362,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Moon": {
+     "lon": 188.29167,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Mars": {
+     "lon": 261.73869,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Mercury": {
+     "lon": 328.42808,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Jupiter": {
+     "lon": 173.93628,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    "Venus": {
+     "lon": 308.72689,
+     "retro": false,
+     "sign_lord": "Saturn",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Saturn": {
+     "lon": 86.98458,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    "Rahu(mean)": {
+     "lon": 1.38496,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Ketu": {
+     "lon": 181.38496,
+     "retro": true,
+     "sign_lord": "Venus",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    }
+   }
+  },
+  {
+   "name": "Dehradun 1999-10-10 02:35",
+   "tz": "IST (UTC+5:30)",
+   "utc_jd": 2451461.378472,
+   "lat": 30.3165,
+   "lon": 78.0322,
+   "ayanamsa": "Krishnamurti",
+   "kp_ayanamsa_deg": 23.75303,
+   "placidus_cusps": [
+    {
+     "house": 1,
+     "lon": 123.72473,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 2,
+     "lon": 149.08815,
+     "sign_lord": "Sun",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 3,
+     "lon": 178.5367,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 4,
+     "lon": 210.92317,
+     "sign_lord": "Mars",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 5,
+     "lon": 243.68384,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    {
+     "house": 6,
+     "lon": 274.83678,
+     "sign_lord": "Saturn",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 7,
+     "lon": 303.72473,
+     "sign_lord": "Saturn",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 8,
+     "lon": 329.08815,
+     "sign_lord": "Saturn",
+     "star_lord": "Jupiter",
+     "sub_lord": "Jupiter",
+     "sub_sub_lord": "Jupiter"
+    },
+    {
+     "house": 9,
+     "lon": 358.5367,
+     "sign_lord": "Jupiter",
+     "star_lord": "Mercury",
+     "sub_lord": "Mercury",
+     "sub_sub_lord": "Mercury"
+    },
+    {
+     "house": 10,
+     "lon": 30.92317,
+     "sign_lord": "Venus",
+     "star_lord": "Sun",
+     "sub_lord": "Sun",
+     "sub_sub_lord": "Sun"
+    },
+    {
+     "house": 11,
+     "lon": 63.68384,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    {
+     "house": 12,
+     "lon": 94.83678,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    }
+   ],
+   "sripati_cusps": [
+    108.25781,
+    138.25781,
+    167.32395,
+    196.3901,
+    226.3901,
+    257.32395,
+    288.25781,
+    318.25781,
+    347.32395,
+    16.3901,
+    46.3901,
+    77.32395
+   ],
+   "ascendant": 123.72473,
+   "mc": 30.92317,
+   "planets": {
+    "Sun": {
+     "lon": 172.36977,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    },
+    "Moon": {
+     "lon": 176.9505,
+     "retro": false,
+     "sign_lord": "Mercury",
+     "star_lord": "Mars",
+     "sub_lord": "Mars",
+     "sub_sub_lord": "Mars"
+    },
+    "Mars": {
+     "lon": 241.105,
+     "retro": false,
+     "sign_lord": "Jupiter",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Mercury": {
+     "lon": 192.91222,
+     "retro": false,
+     "sign_lord": "Venus",
+     "star_lord": "Rahu",
+     "sub_lord": "Rahu",
+     "sub_sub_lord": "Rahu"
+    },
+    "Jupiter": {
+     "lon": 8.01495,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Venus": {
+     "lon": 127.88737,
+     "retro": false,
+     "sign_lord": "Sun",
+     "star_lord": "Ketu",
+     "sub_lord": "Ketu",
+     "sub_sub_lord": "Ketu"
+    },
+    "Saturn": {
+     "lon": 22.02899,
+     "retro": false,
+     "sign_lord": "Mars",
+     "star_lord": "Venus",
+     "sub_lord": "Venus",
+     "sub_sub_lord": "Venus"
+    },
+    "Rahu(mean)": {
+     "lon": 105.71555,
+     "retro": false,
+     "sign_lord": "Moon",
+     "star_lord": "Saturn",
+     "sub_lord": "Saturn",
+     "sub_sub_lord": "Saturn"
+    },
+    "Ketu": {
+     "lon": 285.71555,
+     "retro": true,
+     "sign_lord": "Saturn",
+     "star_lord": "Moon",
+     "sub_lord": "Moon",
+     "sub_sub_lord": "Moon"
+    }
+   }
+  }
+ ]
+}
